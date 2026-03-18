@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fraction Hop</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="game-only">
+    <section class="game-panel">
+      <div class="game-header">
+        <div class="hud compact-hud">
+          <div class="hud-card">
+            <span class="label">Lives</span>
+            <strong id="lives">3</strong>
+          </div>
+          <div class="hud-card">
+            <span class="label">Covered</span>
+            <strong id="score">0</strong>
+          </div>
+          <div class="hud-card">
+            <span class="label">Level</span>
+            <strong id="lane">1 / 10</strong>
+          </div>
+        </div>
+        <button id="restart-button" type="button">Restart</button>
+      </div>
+      <div class="problem-strip">
+        <h2 id="current-problem">3/5 + 4/5 = ?</h2>
+      </div>
+
+      <div class="game-wrap">
+        <div id="game-viewport" class="game-viewport">
+          <div id="game-board" class="game-board" aria-label="Fraction hopping game board"></div>
+        </div>
+      </div>
+
+      <p id="message" class="message">Hop into the first answer pad to begin.</p>
+      <div class="controls" aria-label="Touch controls">
+        <button type="button" class="control-button" data-move="up">Up</button>
+        <div class="control-row">
+          <button type="button" class="control-button" data-move="left">Left</button>
+          <button type="button" class="control-button" data-move="down">Down</button>
+          <button type="button" class="control-button" data-move="right">Right</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
